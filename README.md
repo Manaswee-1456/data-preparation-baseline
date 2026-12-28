@@ -93,3 +93,15 @@ Feature engineering and hyperparameter tuning helped evaluate the model's perfor
 
 ---
 
+## Task 4: Capstone – End-to-End Machine Learning Model
+
+### Understanding
+In this task, we built a complete machine learning pipeline using the Iris Flower Dataset. The pipeline takes the dataset as input, prepares the data, trains a Random Forest Classifier and predicts the flower species. We also performed error analysis to identify incorrect predictions and understand the model's limitations.
+
+### Final Result
+The end-to-end machine learning pipeline was successfully developed. It predicted Iris flower species and evaluated the model using accuracy, precision, recall, F1-score and a confusion matrix.
+
+### Conclusion
+This task helped us understand how to build a complete machine learning project from raw data to final prediction. We also learned how to analyse model errors and identify its assumptions and limitations.
+
+---
