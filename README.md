@@ -59,3 +59,37 @@ The dataset was divided into 80% training data and 20% testing data. The same sp
 All three machine learning models were trained and evaluated. Their performance was compared using a comparison table to identify the best-performing model.
 
 ---
+
+## Task 03: Features and Tuning
+
+### Objective
+To improve machine learning model performance through feature engineering and hyperparameter tuning.
+
+### Dataset
+Iris Flower Dataset.
+
+### Feature Engineering
+Two new features were created:
+1. Petal Area = Petal Length × Petal Width
+2. Sepal Area = Sepal Length × Sepal Width
+
+### Model Used
+Support Vector Machine (SVM).
+
+### Cross-Validation
+5-Fold Stratified Cross-Validation was used to evaluate model performance.
+
+### Hyperparameter Tuning
+GridSearchCV was used to find the best hyperparameter settings for the SVM model.
+
+### Evaluation Metric
+F1 Score (Macro Average).
+
+### Result
+The model was evaluated before and after hyperparameter tuning. The F1 scores were compared to measure the effect of feature engineering and tuning.
+
+### Conclusion
+Feature engineering and hyperparameter tuning helped evaluate the model's performance and identify suitable model settings.
+
+---
+
